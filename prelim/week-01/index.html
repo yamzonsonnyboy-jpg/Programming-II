@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Academic Dashboard for Ivy Grace Guindoy">
+    <title>Student Academic Dashboard | Ivy Grace Guindoy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="dashboard">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">IA</div>
+                <div>
+                    <h1>Academic Portal</h1>
+                    <p>Student Dashboard</p>
+                </div>
+            </div>
+
+            <nav class="navbar">
+                <a href="#dashboard">Dashboard</a>
+                <a href="#subjects">Subjects</a>
+                <a href="#schedule">Class Schedule</a>
+                <a href="#announcements">Announcements</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="welcome">
+            <div>
+                <p class="subtitle">ACADEMIC YEAR 2026–2027</p>
+                <h2>Welcome, Ivy Grace!</h2>
+                <p>Here is your academic overview and weekly learning progress.</p>
+            </div>
+            <div class="welcome-icon">🎓</div>
+        </section>
+
+        <!-- STUDENT INFORMATION -->
+        <section class="section" id="student">
+            <div class="section-heading">
+                <h2>Student Information</h2>
+                <p>Your academic profile</p>
+            </div>
+
+            <div class="student-card">
+                <div class="avatar">IG</div>
+                <div class="student-details">
+                    <h3>Ivy Grace Guindoy</h3>
+                    <p class="student-course">Bachelor of Science in Information Technology</p>
+
+                    <div class="student-info">
+                        <div>
+                            <span>Year Level</span>
+                            <strong>First Year</strong>
+                        </div>
+                        <div>
+                            <span>Section</span>
+                            <strong>BSIT 1-B</strong>
+                        </div>
+                        <div>
+                            <span>Academic Year</span>
+                            <strong>2026–2027</strong>
+                        </div>
+                        <div>
+                            <span>Semester</span>
+                            <strong>First Semester</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACADEMIC OVERVIEW -->
+        <section class="section">
+            <div class="section-heading">
+                <h2>Academic Overview</h2>
+                <p>Your academic statistics</p>
+            </div>
+
+            <div class="overview-grid">
+                <div class="overview-card blue">
+                    <div class="card-icon">📚</div>
+                    <p>Total Enrolled Subjects</p>
+                    <h3>5</h3>
+                    <span>Enrolled subjects</span>
+                </div>
+
+                <div class="overview-card purple">
+                    <div class="card-icon">🎯</div>
+                    <p>Total Academic Units</p>
+                    <h3>14</h3>
+                    <span>Total units</span>
+                </div>
+
+                <div class="overview-card orange">
+                    <div class="card-icon">⏳</div>
+                    <p>Pending Activities</p>
+                    <h3>2</h3>
+                    <span>Needs attention</span>
+                </div>
+
+                <div class="overview-card green">
+                    <div class="card-icon">✅</div>
+                    <p>Completed Activities</p>
+                    <h3>3</h3>
+                    <span>Successfully completed</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENROLLED SUBJECTS -->
+        <section class="section" id="subjects">
+            <div class="section-heading">
+                <h2>Enrolled Subjects</h2>
+                <p>Your current academic subjects</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject Code</th>
+                            <th>Subject Description</th>
+                            <th>Instructor</th>
+                            <th>Units</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CSIT 101</td>
+                            <td>Introduction to Computing</td>
+                            <td>Sample Instructor 1</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>CSIT 102</td>
+                            <td>Computer Programming 1</td>
+                            <td>Sample Instructor 2</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>PROG 102</td>
+                            <td>Programming II</td>
+                            <td>Sample Instructor 3</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>MATH 101</td>
+                            <td>Mathematics in the Modern World</td>
+                            <td>Sample Instructor 4</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>GE 101</td>
+                            <td>Understanding the Self</td>
+                            <td>Sample Instructor 5</td>
+                            <td>2</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note">Note: Subject details and instructors are sample information.</p>
+        </section>
+
+        <!-- CLASS SCHEDULE -->
+        <section class="section" id="schedule">
+            <div class="section-heading">
+                <h2>Weekly Class Schedule</h2>
+                <p>Your weekly learning timetable</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Subject</th>
+                            <th>Time</th>
+                            <th>Room</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>Introduction to Computing</td>
+                            <td>8:00 AM – 10:00 AM</td>
+                            <td>Room 101</td>
+                        </tr>
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>Programming II</td>
+                            <td>9:00 AM – 12:00 PM</td>
+                            <td>Computer Lab 1</td>
+                        </tr>
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>Mathematics in the Modern World</td>
+                            <td>1:00 PM – 3:00 PM</td>
+                            <td>Room 102</td>
+                        </tr>
+                        <tr>
+                            <td>Thursday</td>
+                            <td>Computer Programming 1</td>
+                            <td>8:00 AM – 11:00 AM</td>
+                            <td>Computer Lab 2</td>
+                        </tr>
+                        <tr>
+                            <td>Friday</td>
+                            <td>Understanding the Self</td>
+                            <td>10:00 AM – 12:00 PM</td>
+                            <td>Room 103</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note">Note: Class schedules and room assignments are examples.</p>
+        </section>
+
+        <!-- ANNOUNCEMENTS -->
+        <section class="section" id="announcements">
+            <div class="section-heading">
+                <h2>Announcements</h2>
+                <p>Important academic updates</p>
+            </div>
+
+            <div class="announcement-list">
+                <article class="announcement">
+                    <div class="announcement-icon">📢</div>
+                    <div>
+                        <h3>Upcoming Prelim Examination</h3>
+                        <p>Prepare your notes and review all lessons for the upcoming preliminary examination.</p>
+                        <span>Academic Reminder</span>
+                    </div>
+                </article>
+
+                <article class="announcement">
+                    <div class="announcement-icon">💻</div>
+                    <div>
+                        <h3>Laboratory Activity Submission</h3>
+                        <p>Complete your Programming II laboratory activities and submit your GitHub repository link.</p>
+                        <span>Programming II</span>
+                    </div>
+                </article>
+
+                <article class="announcement">
+                    <div class="announcement-icon">📅</div>
+                    <div>
+                        <h3>Class Schedule Update</h3>
+                        <p>Always check your class schedule for possible changes and important announcements.</p>
+                        <span>Class Information</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ACADEMIC TASK REMINDERS -->
+        <section class="section" id="reminders">
+            <div class="section-heading">
+                <h2>Academic Task Reminders</h2>
+                <p>Track your academic responsibilities</p>
+            </div>
+
+            <div class="task-list">
+                <div class="task-item">
+                    <div>
+                        <h3>Programming II Activity</h3>
+                        <p>Complete the Student Academic Dashboard</p>
+                    </div>
+                    <span class="status pending">Pending</span>
+                </div>
+
+                <div class="task-item">
+                    <div>
+                        <h3>Mathematics Assignment</h3>
+                        <p>Complete the assigned mathematics exercises</p>
+                    </div>
+                    <span class="status completed">Completed</span>
+                </div>
+
+                <div class="task-item">
+                    <div>
+                        <h3>Reading Assignment</h3>
+                        <p>Read and review the assigned learning materials</p>
+                    </div>
+                    <span class="status pending">Pending</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h3>Programming II</h3>
+        <p>Academic Year 2026–2027</p>
+        <p>Developed by Ivy Grace Guindoy | BSIT 1-B</p>
+        <p class="copyright">© 2026 Student Academic Dashboard. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
